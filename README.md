@@ -1,13 +1,11 @@
 # Vexrium Wallet SCOS v0.3-FINAL (PC/SC)
-
-![Vexrium App for Cold Wallet](vexrium.jpg)
-
-> **Smartcard-native cryptographic signing, key slot management, BIP143 SegWit transaction assembly, and multi-network node broadcasting for Vexrium SCOS smartcards on Windows.**
-
 [![Platform](https://img.shields.io/badge/platform-Windows%20(x86%2Fx64)-0078D6?style=flat-square&logo=windows)](#)
 [![Smartcard](https://img.shields.io/badge/interface-PC%2FSC%20(T%3D0%20%2F%20T%3D1)-1F2937?style=flat-square)](#)
 [![Firmware](https://img.shields.io/badge/SCOS-v0.3--FINAL-0F766E?style=flat-square)](#)
 [![Release](https://img.shields.io/badge/release-Windows%20.exe%20Preview-D97706?style=flat-square)](#release-status--roadmap)
+![Vexrium App for Cold Wallet](vexrium.jpg)
+
+> **Smartcard-native cryptographic signing, key slot management, BIP143 SegWit transaction assembly, and multi-network node broadcasting for Vexrium SCOS smartcards on Windows.**
 
 ---
 
